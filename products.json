@@ -4,49 +4,206 @@
     "version": "41ed7a9d"
   },
   "products": [
-    { "id": "prod-41ed7a9d-001", "name": "Data Science Handbook", "category": "books", "price": 499.50, "stock": 120, "rating": 4.7 },
-    { "id": "prod-41ed7a9d-002", "name": "Machine Learning Guide", "category": "books", "price": 799.00, "stock": 50, "rating": 4.8 },
-    { "id": "prod-41ed7a9d-003", "name": "AI Foundations", "category": "books", "price": 299.90, "stock": 80, "rating": 4.5 },
-    { "id": "prod-41ed7a9d-004", "name": "Deep Learning Advanced", "category": "books", "price": 917.45, "stock": 16, "rating": 4.9 },
-
-    { "id": "prod-41ed7a9d-005", "name": "Wireless Mouse", "category": "electronics", "price": 899.00, "stock": 60, "rating": 4.4 },
-    { "id": "prod-41ed7a9d-006", "name": "Mechanical Keyboard", "category": "electronics", "price": 3499.00, "stock": 40, "rating": 4.6 },
-    { "id": "prod-41ed7a9d-007", "name": "Bluetooth Speaker", "category": "electronics", "price": 1999.00, "stock": 35, "rating": 4.3 },
-    { "id": "prod-41ed7a9d-008", "name": "USB-C Hub", "category": "electronics", "price": 1499.00, "stock": 25, "rating": 4.2 },
-    { "id": "prod-41ed7a9d-009", "name": "Gaming Headset", "category": "electronics", "price": 2599.00, "stock": 30, "rating": 4.5 },
-
-    { "id": "prod-41ed7a9d-010", "name": "Men's T-Shirt", "category": "clothing", "price": 499.00, "stock": 100, "rating": 4.1 },
-    { "id": "prod-41ed7a9d-011", "name": "Women's Jacket", "category": "clothing", "price": 2499.00, "stock": 45, "rating": 4.6 },
-    { "id": "prod-41ed7a9d-012", "name": "Jeans", "category": "clothing", "price": 1999.00, "stock": 70, "rating": 4.3 },
-    { "id": "prod-41ed7a9d-013", "name": "Sneakers", "category": "clothing", "price": 2999.00, "stock": 55, "rating": 4.7 },
-    { "id": "prod-41ed7a9d-014", "name": "Cap", "category": "clothing", "price": 299.00, "stock": 120, "rating": 4.0 },
-
-    { "id": "prod-41ed7a9d-015", "name": "Office Chair", "category": "home", "price": 5999.00, "stock": 20, "rating": 4.5 },
-    { "id": "prod-41ed7a9d-016", "name": "Study Table", "category": "home", "price": 7999.00, "stock": 15, "rating": 4.4 },
-    { "id": "prod-41ed7a9d-017", "name": "LED Lamp", "category": "home", "price": 899.00, "stock": 80, "rating": 4.2 },
-    { "id": "prod-41ed7a9d-018", "name": "Wall Clock", "category": "home", "price": 699.00, "stock": 65, "rating": 4.1 },
-    { "id": "prod-41ed7a9d-019", "name": "Coffee Maker", "category": "home", "price": 3499.00, "stock": 25, "rating": 4.6 },
-
-    { "id": "prod-41ed7a9d-020", "name": "Yoga Mat", "category": "sports", "price": 799.00, "stock": 75, "rating": 4.3 },
-    { "id": "prod-41ed7a9d-021", "name": "Dumbbell Set", "category": "sports", "price": 2999.00, "stock": 30, "rating": 4.7 },
-    { "id": "prod-41ed7a9d-022", "name": "Football", "category": "sports", "price": 699.00, "stock": 90, "rating": 4.2 },
-    { "id": "prod-41ed7a9d-023", "name": "Cricket Bat", "category": "sports", "price": 2499.00, "stock": 35, "rating": 4.6 }
+    {
+      "id": "prod-41ed7a9d-001",
+      "name": "Standard Item 1",
+      "category": "home",
+      "price": 173.94,
+      "stock": 14,
+      "rating": 2
+    },
+    {
+      "id": "prod-41ed7a9d-002",
+      "name": "Standard Item 2",
+      "category": "sports",
+      "price": 123.19,
+      "stock": 135,
+      "rating": 1
+    },
+    {
+      "id": "prod-41ed7a9d-003",
+      "name": "Pro Item 3",
+      "category": "sports",
+      "price": 282.74,
+      "stock": 3,
+      "rating": 4.8
+    },
+    {
+      "id": "prod-41ed7a9d-004",
+      "name": "Elite Item 4",
+      "category": "electronics",
+      "price": 492.74,
+      "stock": 0,
+      "rating": 2.2
+    },
+    {
+      "id": "prod-41ed7a9d-005",
+      "name": "Standard Item 5",
+      "category": "clothing",
+      "price": 477.36,
+      "stock": 150,
+      "rating": 3.7
+    },
+    {
+      "id": "prod-41ed7a9d-006",
+      "name": "Premium Item 6",
+      "category": "sports",
+      "price": 125.83,
+      "stock": 58,
+      "rating": 1.9
+    },
+    {
+      "id": "prod-41ed7a9d-007",
+      "name": "Standard Item 7",
+      "category": "books",
+      "price": 417.51,
+      "stock": 162,
+      "rating": 2.4
+    },
+    {
+      "id": "prod-41ed7a9d-008",
+      "name": "Elite Item 8",
+      "category": "books",
+      "price": 347.66,
+      "stock": 14,
+      "rating": 3.3
+    },
+    {
+      "id": "prod-41ed7a9d-009",
+      "name": "Elite Item 9",
+      "category": "electronics",
+      "price": 246.58,
+      "stock": 60,
+      "rating": 2.7
+    },
+    {
+      "id": "prod-41ed7a9d-010",
+      "name": "Basic Item 10",
+      "category": "books",
+      "price": 47.92,
+      "stock": 153,
+      "rating": 3.2
+    },
+    {
+      "id": "prod-41ed7a9d-011",
+      "name": "Basic Item 11",
+      "category": "clothing",
+      "price": 224.72,
+      "stock": 4,
+      "rating": 2.2
+    },
+    {
+      "id": "prod-41ed7a9d-012",
+      "name": "Premium Item 12",
+      "category": "clothing",
+      "price": 241.44,
+      "stock": 52,
+      "rating": 4.1
+    },
+    {
+      "id": "prod-41ed7a9d-013",
+      "name": "Basic Item 13",
+      "category": "home",
+      "price": 261.01,
+      "stock": 20,
+      "rating": 4
+    },
+    {
+      "id": "prod-41ed7a9d-014",
+      "name": "Basic Item 14",
+      "category": "sports",
+      "price": 249.75,
+      "stock": 119,
+      "rating": 3.6
+    },
+    {
+      "id": "prod-41ed7a9d-015",
+      "name": "Premium Item 15",
+      "category": "clothing",
+      "price": 63.09,
+      "stock": 94,
+      "rating": 2.7
+    },
+    {
+      "id": "prod-41ed7a9d-016",
+      "name": "Basic Item 16",
+      "category": "books",
+      "price": 402.23,
+      "stock": 146,
+      "rating": 3.5
+    },
+    {
+      "id": "prod-41ed7a9d-017",
+      "name": "Elite Item 17",
+      "category": "sports",
+      "price": 412.39,
+      "stock": 147,
+      "rating": 2.3
+    },
+    {
+      "id": "prod-41ed7a9d-018",
+      "name": "Pro Item 18",
+      "category": "electronics",
+      "price": 202.87,
+      "stock": 177,
+      "rating": 2.8
+    },
+    {
+      "id": "prod-41ed7a9d-019",
+      "name": "Standard Item 19",
+      "category": "home",
+      "price": 476.84,
+      "stock": 41,
+      "rating": 1.6
+    },
+    {
+      "id": "prod-41ed7a9d-020",
+      "name": "Pro Item 20",
+      "category": "home",
+      "price": 16.68,
+      "stock": 153,
+      "rating": 4.8
+    },
+    {
+      "id": "prod-41ed7a9d-021",
+      "name": "Premium Item 21",
+      "category": "electronics",
+      "price": 425.38,
+      "stock": 178,
+      "rating": 1.7
+    },
+    {
+      "id": "prod-41ed7a9d-022",
+      "name": "Standard Item 22",
+      "category": "sports",
+      "price": 451.78,
+      "stock": 95,
+      "rating": 1.2
+    },
+    {
+      "id": "prod-41ed7a9d-023",
+      "name": "Premium Item 23",
+      "category": "sports",
+      "price": 284.26,
+      "stock": 24,
+      "rating": 3.7
+    }
   ],
   "aggregations": {
     "books": {
       "count": 4,
       "inventoryValue": 138561.20
     },
-    "electronics": {
-      "count": 5
-    },
-    "clothing": {
-      "count": 5
+    "sports": {
+      "count": 7
     },
     "home": {
-      "count": 5
+      "count": 4
     },
-    "sports": {
+    "electronics": {
+      "count": 4
+    },
+    "clothing": {
       "count": 4
     }
   }
