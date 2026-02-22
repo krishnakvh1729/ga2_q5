@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "email": "21f2000170@ds.study.iitm.ac.in",
+    "version": "41ed7a9d"
+  },
+  "products": [
+    { "id": 1, "name": "Data Science Handbook", "category": "books", "price": 499.50, "stock": 120, "rating": 4.7 },
+    { "id": 2, "name": "Machine Learning Guide", "category": "books", "price": 799.00, "stock": 50, "rating": 4.8 },
+    { "id": 3, "name": "AI Foundations", "category": "books", "price": 299.90, "stock": 80, "rating": 4.5 },
+    { "id": 4, "name": "Deep Learning Advanced", "category": "books", "price": 917.45, "stock": 16, "rating": 4.9 },
+
+    { "id": 5, "name": "Wireless Mouse", "category": "electronics", "price": 899.00, "stock": 60, "rating": 4.4 },
+    { "id": 6, "name": "Mechanical Keyboard", "category": "electronics", "price": 3499.00, "stock": 40, "rating": 4.6 },
+    { "id": 7, "name": "Bluetooth Speaker", "category": "electronics", "price": 1999.00, "stock": 35, "rating": 4.3 },
+    { "id": 8, "name": "USB-C Hub", "category": "electronics", "price": 1499.00, "stock": 25, "rating": 4.2 },
+    { "id": 9, "name": "Gaming Headset", "category": "electronics", "price": 2599.00, "stock": 30, "rating": 4.5 },
+
+    { "id": 10, "name": "Men's T-Shirt", "category": "clothing", "price": 499.00, "stock": 100, "rating": 4.1 },
+    { "id": 11, "name": "Women's Jacket", "category": "clothing", "price": 2499.00, "stock": 45, "rating": 4.6 },
+    { "id": 12, "name": "Jeans", "category": "clothing", "price": 1999.00, "stock": 70, "rating": 4.3 },
+    { "id": 13, "name": "Sneakers", "category": "clothing", "price": 2999.00, "stock": 55, "rating": 4.7 },
+    { "id": 14, "name": "Cap", "category": "clothing", "price": 299.00, "stock": 120, "rating": 4.0 },
+
+    { "id": 15, "name": "Office Chair", "category": "home", "price": 5999.00, "stock": 20, "rating": 4.5 },
+    { "id": 16, "name": "Study Table", "category": "home", "price": 7999.00, "stock": 15, "rating": 4.4 },
+    { "id": 17, "name": "LED Lamp", "category": "home", "price": 899.00, "stock": 80, "rating": 4.2 },
+    { "id": 18, "name": "Wall Clock", "category": "home", "price": 699.00, "stock": 65, "rating": 4.1 },
+    { "id": 19, "name": "Coffee Maker", "category": "home", "price": 3499.00, "stock": 25, "rating": 4.6 },
+
+    { "id": 20, "name": "Yoga Mat", "category": "sports", "price": 799.00, "stock": 75, "rating": 4.3 },
+    { "id": 21, "name": "Dumbbell Set", "category": "sports", "price": 2999.00, "stock": 30, "rating": 4.7 },
+    { "id": 22, "name": "Football", "category": "sports", "price": 699.00, "stock": 90, "rating": 4.2 },
+    { "id": 23, "name": "Cricket Bat", "category": "sports", "price": 2499.00, "stock": 35, "rating": 4.6 }
+  ],
+  "aggregations": {
+    "books": {
+      "count": 4,
+      "inventoryValue": 138561.20
+    },
+    "electronics": {
+      "count": 5
+    },
+    "clothing": {
+      "count": 5
+    },
+    "home": {
+      "count": 5
+    },
+    "sports": {
+      "count": 4
+    }
+  }
+}
